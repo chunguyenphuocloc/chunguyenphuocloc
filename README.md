@@ -1,71 +1,90 @@
-<!-- High-Tech Animated Header Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:003b5c,100:00e5ff&height=190&section=header&text=Chu%20Nguyen%20Phuoc%20Loc&fontSize=42&fontColor=e0f7ff&fontAlignY=38&desc=Electrical%20%26%20Electronics%20Engineering%20%E2%80%A2%20HCMIU&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<div align="center">
+
+<!-- Minimalist High-Tech Animated Typing Banner (Seamless Dark) -->
+<a href="https://github.com/chunguyenphuocloc">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&height=65&lines=CHU+NGUYEN+PHUOC+LOC;DIGITAL+SYSTEM+DESIGN+%26+FPGA;EMBEDDED+IoT+%26+CUSTOM+PCB;DIGITAL+SIGNAL+PROCESSING" alt="Typing SVG" />
+</a>
+
+<sub>
+  <strong>Electrical &amp; Electronics Engineering</strong> &nbsp;·&nbsp; International University – VNU-HCM (HCMIU) &nbsp;·&nbsp; Ho Chi Minh City, Vietnam
+</sub>
+
+<br /><br />
+
+<!-- Sleek Monochrome High-Tech Pills -->
+<p>
+  <img src="https://img.shields.io/badge/RTL_%2F_FPGA-Verilog_%E2%80%A2_SV_%E2%80%A2_VHDL-0D1117?style=flat-square&labelColor=161B22&color=38BDF8" />
+  <img src="https://img.shields.io/badge/MCU_%2F_IoT-ESP32_%E2%80%A2_ESP8266_%E2%80%A2_MQTTS-0D1117?style=flat-square&labelColor=161B22&color=818CF8" />
+  <img src="https://img.shields.io/badge/HARDWARE-Custom_PCB_%E2%80%A2_DE10--Standard-0D1117?style=flat-square&labelColor=161B22&color=2DD4BF" />
+  <img src="https://img.shields.io/badge/DSP-Python_%E2%80%A2_Q15_%E2%80%A2_FFT-0D1117?style=flat-square&labelColor=161B22&color=38BDF8" />
 </p>
 
-<!-- Animated Typing Terminal Text -->
-<p align="center">
-  <a href="https://github.com/chunguyenphuocloc">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=DSD+%26+FPGA+%7C+Verilog+%E2%80%A2+SystemVerilog+%E2%80%A2+VHDL+%E2%80%A2+AMBA;Microcontrollers+%26+Embedded+IoT+%7C+ESP32+%E2%80%A2+ESP8266+%E2%80%A2+PCB;Digital+Signal+Processing+%7C+Python+%E2%80%A2+Q15+Fixed-Point+%E2%80%A2+FFT" alt="Typing SVG" />
-  </a>
-</p>
+</div>
 
 ---
 
-### `>_` System Profile
+### `01 //` ENGINEERING DOMAINS
 
-```yaml
-engineer:
-  name: "Chu Nguyen Phuoc Loc"
-  major: "Electrical & Electronics Engineering (HCMIU - VNU-HCM)"
-  focus_areas:
-    - "Digital System Design (DSD) & FPGA (Terasic DE10-Standard, DE2-115)"
-    - "RTL Design & Bus Protocols (Verilog, SystemVerilog, VHDL, AMBA AHB/APB)"
-    - "Microcontrollers, Embedded IoT & Custom PCB (ESP32, ESP8266, MQTTS/TLS)"
-    - "Digital Signal Processing (DSP) & Fixed-Point Q15 / FFT in Python"
-  status: "Open to Internship Opportunities in IC/FPGA Design, Embedded & IoT"
-```
-
----
-
-### `⚡` Hardware, HDL & Software Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Verilog%20%2F%20SystemVerilog-0A0E1A?style=for-the-badge&logo=intel&logoColor=00E5FF" />
-  <img src="https://img.shields.io/badge/VHDL-0A0E1A?style=for-the-badge&logo=amd&logoColor=00E5FF" />
-  <img src="https://img.shields.io/badge/Intel%20Quartus%20Prime-0068B5?style=for-the-badge&logo=intel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Icarus%20Verilog%20%2F%20GHDL-111827?style=for-the-badge&logo=gnu&logoColor=00FF9D" />
-  <img src="https://img.shields.io/badge/ESP32%20%2F%20ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/MQTT%20%2F%20TLS-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,arduino,js,react,flask,sqlite,html,git,vscode&theme=dark" />
-</p>
-
----
-
-### `🚀` Featured Engineering Repositories
-
-| Project / Course | Focus & Tech Stack | Key Highlights |
-|---|---|---|
-| **[`ahb-apb-bridge`](https://github.com/chunguyenphuocloc/ahb-apb-bridge)** | `Verilog` • `AMBA AHB-Lite / APB4` • `DE2-115 FPGA` | Synthesizable AHB-to-APB bridge with GPIO, Timer, UART TX & 7-Segment slaves (`74/74` self-checking tests PASS) |
-| **[`digital-system-design`](https://github.com/chunguyenphuocloc/digital-system-design)** | `Verilog` • `SystemVerilog` • `VHDL` • `DE10-Standard` | Labs 01–07 (gate-level suite, Single/Multi-Cycle & Pipelined MIPS DE10-Standard wrappers + `bne` extension) & FSM/Sequential HWs |
-| **[`smart-hotel-iot`](https://github.com/chunguyenphuocloc/smart-hotel-iot)** | `ESP8266` • `MQTTS` • `Flask` • `React Native` • `SQLite` | Full-stack Smart Hotel IoT platform with TLS room nodes, REST & Voice API, Web Dashboard, Mobile App & Simulator |
-| **[`smarthome-esp-hw-simulator`](https://github.com/chunguyenphuocloc/smarthome-esp-hw-simulator)** | `ESP32` • `ESP8266` • `PCB Design` • `Python MQTTS` | Custom ESP32 & ESP8266 SmartHome PCB designs (schematics, 2D/3D renders, BOMs) + 99-node MQTTS simulator & dashboard |
-| **[`digital-signal-processing`](https://github.com/chunguyenphuocloc/digital-signal-processing)** | `Python` • `NumPy` • `SciPy` • `SymPy` • `Jupyter` | Sampling/Sinc vs. ZOH, Sigma-Delta noise shaping, circular-buffer & fixed-point `Q15`/FFT convolution, Z-transform IIR notch filter |
-| **[`internet-of-things`](https://github.com/chunguyenphuocloc/internet-of-things)** | `ESP8266` • `MQTT` • `Flask` • `Tkinter` • `SQLite` | ESP8266 multi-sensor node firmware and interactive Flask + Tkinter + MIT App Inventor MQTT dashboard |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Digital Design &amp; FPGA</strong><br /><br />
+      <code>Verilog</code> · <code>SystemVerilog</code> · <code>VHDL</code><br /><br />
+      <sub>
+        • AMBA AHB-Lite to APB4 Bridge<br />
+        • Single / Multi-Cycle / Pipelined MIPS<br />
+        • FSMs &amp; Gate-Level Architecture<br />
+        • Terasic DE10-Standard &amp; DE2-115
+      </sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Microcontrollers &amp; IoT</strong><br /><br />
+      <code>ESP32</code> · <code>ESP8266</code> · <code>PCB</code><br /><br />
+      <sub>
+        • Custom 2-Layer SmartHome PCBs<br />
+        • MQTTS / TLS Cloud Telemetry<br />
+        • 99-Node Virtual IoT Simulator<br />
+        • Flask REST, SQLite &amp; React Native
+      </sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Signal Processing</strong><br /><br />
+      <code>Python</code> · <code>NumPy</code> · <code>SciPy</code><br /><br />
+      <sub>
+        • Sampling, Aliasing, Sinc vs. ZOH<br />
+        • Sigma-Delta Noise Shaping<br />
+        • Fixed-Point Q15 &amp; FFT Convolution<br />
+        • Z-Transform &amp; IIR Notch Filters
+      </sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### `📊` GitHub Telemetry
+### `02 //` SELECTED WORK
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chunguyenphuocloc&show_icons=true&theme=tokyonight&bg_color=0a0e1a&title_color=00e5ff&icon_color=00ff9d&border_color=1e2d45&hide_border=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chunguyenphuocloc&layout=compact&theme=tokyonight&bg_color=0a0e1a&title_color=00e5ff&border_color=1e2d45&hide_border=false" />
-</p>
+| Repository | Architecture & Stack | Verified Scope |
+| :--- | :--- | :--- |
+| **[`ahb-apb-bridge`](https://github.com/chunguyenphuocloc/ahb-apb-bridge)** | `Verilog` · `AMBA 3/4` · `Quartus` | AHB-Lite to APB4 bridge + GPIO, Timer, UART TX, 7-Seg slaves (`74/74` tests PASS) |
+| **[`digital-system-design`](https://github.com/chunguyenphuocloc/digital-system-design)** | `Verilog` · `SystemVerilog` · `VHDL` | Labs 01–07 on DE10-Standard (incl. Multi-Cycle `bne` extension) + 80+ FSM/Sequential sims |
+| **[`smart-hotel-iot`](https://github.com/chunguyenphuocloc/smart-hotel-iot)** | `ESP8266` · `MQTTS` · `Flask` · `Expo` | End-to-end Smart Hotel platform: TLS room nodes, Voice/REST API, Web & Mobile apps |
+| **[`smarthome-esp-hw-simulator`](https://github.com/chunguyenphuocloc/smarthome-esp-hw-simulator)** | `ESP32` · `ESP8266` · `PCB` · `Python` | Custom ESP32/8266 schematics, 2D/3D PCB renders, BOMs + 99-node MQTTS simulator |
+| **[`digital-signal-processing`](https://github.com/chunguyenphuocloc/digital-signal-processing)** | `Python` · `SciPy` · `SymPy` | 5 DSP labs: quantization, oversampling, circular-buffer/Q15/FFT FIR & Z-domain analysis |
+| **[`internet-of-things`](https://github.com/chunguyenphuocloc/internet-of-things)** | `ESP8266` · `MQTT` · `Flask` · `Tkinter` | Multi-sensor NodeMCU firmware + Flask/SQLite/Tkinter/App Inventor MQTT dashboard |
 
-<!-- Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:003b5c,100:0a0e1a&height=100&section=footer" width="100%" />
-</p>
+---
+
+### `03 //` TOOLCHAIN
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,arduino,js,react,flask,sqlite,git,vscode&perline=10&theme=dark" />
+</div>
+
+---
+
+### `04 //` LIVE ACTIVITY
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chunguyenphuocloc&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&area_color=0ea5e9&hide_border=true&custom_title=Contribution%20Telemetry" width="100%" />
+</div>
