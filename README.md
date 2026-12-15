@@ -13,9 +13,9 @@
 
 <!-- Cohesive Silicon-Dark Domain Pills -->
 <p>
-  <img src="https://img.shields.io/badge/DSD_%2F_FPGA-Verilog_%E2%80%A2_SV_%E2%80%A2_VHDL-0D1117?style=flat-square&labelColor=161B22&color=38BDF8" />
+  <img src="https://img.shields.io/badge/DSD_%2F_FPGA-Verilog_%E2%80%A2_SV_%E2%80%A2_UVM_%E2%80%A2_VHDL-0D1117?style=flat-square&labelColor=161B22&color=38BDF8" />
   <img src="https://img.shields.io/badge/MCU_%2F_IoT-ESP32_%E2%80%A2_ESP8266_%E2%80%A2_MQTTS-0D1117?style=flat-square&labelColor=161B22&color=818CF8" />
-  <img src="https://img.shields.io/badge/HARDWARE-Custom_PCB_%E2%80%A2_DE10--Standard-0D1117?style=flat-square&labelColor=161B22&color=2DD4BF" />
+  <img src="https://img.shields.io/badge/HARDWARE-RISC--V_SoC_%E2%80%A2_Custom_PCB-0D1117?style=flat-square&labelColor=161B22&color=2DD4BF" />
   <img src="https://img.shields.io/badge/DSP-Python_%E2%80%A2_Q15_%E2%80%A2_FFT-0D1117?style=flat-square&labelColor=161B22&color=38BDF8" />
 </p>
 
@@ -44,12 +44,12 @@
   <tr>
     <td width="33%" valign="top">
       <strong>Digital Design &amp; FPGA</strong><br /><br />
-      <code>Verilog</code> · <code>SystemVerilog</code> · <code>VHDL</code><br /><br />
+      <code>Verilog</code> · <code>SV / SVA / UVM</code> · <code>VHDL</code><br /><br />
       <sub>
+        ▸ RISC-V RV32I SoC (APB, AXI-L, DMA)<br />
         ▸ AMBA AHB-Lite to APB4 Bridge<br />
-        ▸ Single / Multi-Cycle / Pipelined MIPS<br />
-        ▸ FSMs &amp; Gate-Level Architecture<br />
-        ▸ Terasic DE10-Standard &amp; DE2-115
+        ▸ MIPS &amp; RISC-V on DE10-Standard<br />
+        ▸ FSMs, OOP Verification &amp; UVM
       </sub>
     </td>
     <td width="33%" valign="top">
@@ -81,8 +81,9 @@
 
 | Domain | Repository | Architecture &amp; Stack | Verified Scope |
 | :---: | :--- | :--- | :--- |
+| `SoC` | **[`riscv-rv32i-soc-fpga`](https://github.com/chunguyenphuocloc/riscv-rv32i-soc-fpga)** | `Verilog` · `RV32I` · `APB/AXI-L` · `DMA` | Full RV32I SoC + bare-metal C firmware &amp; DE10-Standard verification (`922` ALMs) |
 | `RTL` | **[`ahb-apb-bridge`](https://github.com/chunguyenphuocloc/ahb-apb-bridge)** | `Verilog` · `AMBA 3/4` · `Quartus` | AHB-Lite to APB4 bridge + GPIO, Timer, UART TX, 7-Seg (`74/74` PASS) |
-| `FPGA` | **[`digital-system-design`](https://github.com/chunguyenphuocloc/digital-system-design)** | `Verilog` · `SV` · `VHDL` | Labs 01–07 on DE10-Standard (incl. `bne` extension) + 80+ FSM/Seq sims |
+| `FPGA` | **[`digital-system-design`](https://github.com/chunguyenphuocloc/digital-system-design)** | `Verilog` · `SV/SVA` · `UVM` · `VHDL` | Labs 01–08 (MIPS &amp; RISC-V on DE10-Standard) + HW 01–09 (FSM, OOP, SVA, UVM) |
 | `IoT` | **[`smart-hotel-iot`](https://github.com/chunguyenphuocloc/smart-hotel-iot)** | `ESP8266` · `MQTTS` · `Flask` · `Expo` | Full-stack Smart Hotel: TLS room nodes, Voice/REST API, Web &amp; Mobile |
 | `PCB` | **[`smarthome-esp-hw-simulator`](https://github.com/chunguyenphuocloc/smarthome-esp-hw-simulator)** | `ESP32` · `ESP8266` · `PCB` · `Python` | Custom ESP32/8266 schematics, 2D/3D PCB renders, BOMs + 99-node sim |
 | `DSP` | **[`digital-signal-processing`](https://github.com/chunguyenphuocloc/digital-signal-processing)** | `Python` · `SciPy` · `SymPy` | 5 DSP labs: quantization, oversampling, Q15/FFT FIR &amp; IIR notch filter |
@@ -121,16 +122,16 @@
   <table>
     <tr>
       <td align="center" width="33%">
-        <img src="https://raw.githubusercontent.com/chunguyenphuocloc/digital-system-design/main/labs/lab-05-single-cycle-mips-processor/results/board-photos/6.png" width="100%" /><br />
-        <sub><strong>Single-Cycle MIPS</strong></sub>
+        <img src="https://raw.githubusercontent.com/chunguyenphuocloc/riscv-rv32i-soc-fpga/main/results/board-photos/13.png" width="100%" /><br />
+        <sub><strong>RISC-V RV32I SoC + DMA</strong></sub>
       </td>
       <td align="center" width="33%">
         <img src="https://raw.githubusercontent.com/chunguyenphuocloc/digital-system-design/main/labs/lab-06-multicycle-mips-processor/results/board-photos/ex12.png" width="100%" /><br />
         <sub><strong>Multi-Cycle MIPS (<code>bne</code>)</strong></sub>
       </td>
       <td align="center" width="33%">
-        <img src="https://raw.githubusercontent.com/chunguyenphuocloc/digital-system-design/main/labs/lab-07-pipelined-mips-processor/results/board-photos/ex13%284%29.png" width="100%" /><br />
-        <sub><strong>5-Stage Pipelined MIPS</strong></sub>
+        <img src="https://raw.githubusercontent.com/chunguyenphuocloc/digital-system-design/main/labs/lab-08-pipelined-riscv-processor/results/board-photos/ex17%20%281%29.png" width="100%" /><br />
+        <sub><strong>5-Stage Pipelined RISC-V</strong></sub>
       </td>
     </tr>
   </table>
