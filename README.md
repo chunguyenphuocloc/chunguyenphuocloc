@@ -14,7 +14,7 @@
 <!-- Cohesive Silicon-Dark Domain Pills -->
 <p>
   <img src="https://img.shields.io/badge/DSD_%2F_FPGA-Verilog_%E2%80%A2_SV_%E2%80%A2_UVM_%E2%80%A2_VHDL-0D1117?style=flat-square&labelColor=161B22&color=38BDF8" />
-  <img src="https://img.shields.io/badge/MCU_%2F_IoT-ESP32_%E2%80%A2_ESP8266_%E2%80%A2_MQTTS-0D1117?style=flat-square&labelColor=161B22&color=818CF8" />
+  <img src="https://img.shields.io/badge/MCU_%2F_IoT-ATmega32_%E2%80%A2_ESP32_%E2%80%A2_ESP8266-0D1117?style=flat-square&labelColor=161B22&color=818CF8" />
   <img src="https://img.shields.io/badge/HARDWARE-RISC--V_SoC_%E2%80%A2_Custom_PCB-0D1117?style=flat-square&labelColor=161B22&color=2DD4BF" />
   <img src="https://img.shields.io/badge/DSP-Python_%E2%80%A2_Q15_%E2%80%A2_FFT-0D1117?style=flat-square&labelColor=161B22&color=38BDF8" />
 </p>
@@ -54,12 +54,12 @@
     </td>
     <td width="33%" valign="top">
       <strong>Microcontrollers &amp; IoT</strong><br /><br />
-      <code>ESP32</code> · <code>ESP8266</code> · <code>PCB</code><br /><br />
+      <code>ATmega32</code> · <code>ESP32/8266</code> · <code>PCB</code><br /><br />
       <sub>
-        ▸ Custom 2-Layer SmartHome PCBs<br />
-        ▸ MQTTS / TLS Cloud Telemetry<br />
+        ▸ Custom SmartFarm &amp; SmartHome PCBs<br />
+        ▸ MQTTS / TLS &amp; Blynk Cloud Alerts<br />
         ▸ 99-Node Virtual IoT Simulator<br />
-        ▸ Flask REST, SQLite &amp; React Native
+        ▸ Full-Stack Web &amp; React Native Apps
       </sub>
     </td>
     <td width="33%" valign="top">
@@ -91,7 +91,71 @@
 
 <br />
 
-### `03 //` TOOLCHAIN
+### `03 //` HARDWARE &amp; SOFTWARE SHOWCASE
+
+#### MPS Smart Farm — Custom `ATmega32 + NodeMCU` PCB &amp; Blynk Real-Time Alerts
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="mps-pcb-blocks.png" width="100%" /><br />
+      <sub><strong>Custom PCB Functional Architecture</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="mps-real-pcb.png" width="100%" /><br />
+      <sub><strong>Assembled Hardware</strong> (LCD, OLED, 4-Ch Relay)</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="mps-blynk-alerts.png" width="100%" /><br />
+      <sub><strong>Blynk Mobile App</strong> &amp; Intrusion Alerts</sub>
+    </td>
+  </tr>
+</table>
+
+#### FPGA Hardware Verification — Terasic `DE10-Standard` (`Cyclone V`)
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/chunguyenphuocloc/riscv-rv32i-soc-fpga/main/results/board-photos/13.png" width="100%" /><br />
+      <sub><strong>RISC-V RV32I SoC + DMA</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/chunguyenphuocloc/digital-system-design/main/labs/lab-06-multicycle-mips-processor/results/board-photos/ex12.png" width="100%" /><br />
+      <sub><strong>Multi-Cycle MIPS (<code>bne</code>)</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/chunguyenphuocloc/digital-system-design/main/labs/lab-08-pipelined-riscv-processor/results/board-photos/ex17%20%281%29.png" width="100%" /><br />
+      <sub><strong>5-Stage Pipelined RISC-V</strong></sub>
+    </td>
+  </tr>
+</table>
+
+#### University Management Web Application — `Loc Academy`
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="web-login.png" width="100%" /><br />
+      <sub><strong>Authentication Portal</strong></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="web-dashboard.png" width="100%" /><br />
+      <sub><strong>Admin Analytics &amp; Tuition Dashboard</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="web-schedule.png" width="100%" /><br />
+      <sub><strong>Course &amp; Schedule Assignment</strong></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="web-students.png" width="100%" /><br />
+      <sub><strong>Faculty &amp; Student Management</strong></sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### `04 //` TOOLCHAIN &amp; ACTIVITY
 
 <div align="center">
 
@@ -106,36 +170,11 @@
 
 <img src="https://skillicons.dev/icons?i=py,c,cpp,arduino,js,react,flask,sqlite,git,vscode&perline=10&theme=dark" />
 
+<br /><br />
+
+<img src="https://streak-stats.demolab.com?user=chunguyenphuocloc&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
+
 </div>
-
-<br />
-
-### `04 //` ACTIVITY &amp; HARDWARE PREVIEW
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=chunguyenphuocloc&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
-</div>
-
-<details>
-  <summary><code>▸ Click to expand FPGA Hardware Verification (Terasic DE10-Standard Cyclone V)</code></summary>
-  <br />
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <img src="https://raw.githubusercontent.com/chunguyenphuocloc/riscv-rv32i-soc-fpga/main/results/board-photos/13.png" width="100%" /><br />
-        <sub><strong>RISC-V RV32I SoC + DMA</strong></sub>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://raw.githubusercontent.com/chunguyenphuocloc/digital-system-design/main/labs/lab-06-multicycle-mips-processor/results/board-photos/ex12.png" width="100%" /><br />
-        <sub><strong>Multi-Cycle MIPS (<code>bne</code>)</strong></sub>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://raw.githubusercontent.com/chunguyenphuocloc/digital-system-design/main/labs/lab-08-pipelined-riscv-processor/results/board-photos/ex17%20%281%29.png" width="100%" /><br />
-        <sub><strong>5-Stage Pipelined RISC-V</strong></sub>
-      </td>
-    </tr>
-  </table>
-</details>
 
 <br />
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:38bdf8,100:0d1117&height=2" width="100%" />
